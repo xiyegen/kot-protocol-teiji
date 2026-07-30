@@ -1,0 +1,211 @@
+#kot-remaining-panel {
+  position: fixed;
+  top: 80px;
+  right: 10px;
+  z-index: 99999;
+  background: #fff;
+  border: 2px solid #4a90d9;
+  border-radius: 8px;
+  padding: 16px;
+  font-family: -apple-system, sans-serif;
+  font-size: 14px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+  min-width: 280px;
+}
+
+#kot-remaining-panel h3 {
+  margin: 0 0 12px 0;
+  font-size: 15px;
+  color: #333;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 8px;
+}
+
+#kot-remaining-panel .kot-row {
+  display: flex;
+  justify-content: space-between;
+  margin: 4px 0;
+  color: #555;
+}
+
+#kot-remaining-panel .kot-row.total {
+  border-top: 2px solid #4a90d9;
+  margin-top: 8px;
+  padding-top: 8px;
+  font-weight: bold;
+  color: #222;
+}
+
+#kot-remaining-panel .kot-row.remaining {
+  font-size: 18px;
+  font-weight: bold;
+  color: #d9534f;
+  margin-top: 4px;
+}
+
+#kot-remaining-panel .kot-error-section {
+  margin-top: 12px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+}
+
+#kot-remaining-panel .kot-error-section label {
+  font-size: 12px;
+  color: #888;
+}
+
+#kot-remaining-panel .kot-error-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 4px 0;
+}
+
+#kot-remaining-panel .kot-error-input-h,
+#kot-remaining-panel .kot-error-input-m {
+  width: 44px;
+  padding: 4px 6px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 14px;
+  text-align: right;
+}
+
+#kot-remaining-panel .kot-toggle {
+  position: absolute;
+  top: 8px;
+  right: 10px;
+  cursor: pointer;
+  font-size: 16px;
+  color: #999;
+  background: none;
+  border: none;
+}
+
+#kot-remaining-panel.collapsed .kot-body {
+  display: none;
+}
+
+#kot-remaining-panel .kot-row.perday {
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #eee;
+  font-size: 15px;
+  font-weight: bold;
+  color: #333;
+}
+
+/* ⏱ 計算機 */
+#kot-remaining-panel .kot-calc-btn {
+  cursor: pointer;
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  padding: 2px 5px;
+  color: #888;
+  line-height: 1;
+}
+#kot-remaining-panel .kot-calc-btn:hover {
+  background: #f0f0f0;
+}
+
+#kot-remaining-panel .kot-calc-section {
+  background: #f8f9fa;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 8px 10px;
+  margin: 2px 0 6px 0;
+  font-size: 13px;
+}
+
+#kot-remaining-panel .kot-calc-times {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+#kot-remaining-panel .kot-calc-times label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #555;
+}
+#kot-remaining-panel .kot-calc-times input[type="time"] {
+  padding: 3px 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 90px;
+}
+
+#kot-remaining-panel .kot-break-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin: 3px 0;
+  color: #555;
+}
+#kot-remaining-panel .kot-break-row input[type="time"] {
+  padding: 3px 5px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 13px;
+  width: 90px;
+}
+#kot-remaining-panel .kot-break-remove {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #aaa;
+  font-size: 14px;
+  padding: 0 2px;
+}
+#kot-remaining-panel .kot-break-remove:hover { color: #d9534f; }
+
+#kot-remaining-panel .kot-break-add-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #4a90d9;
+  font-size: 12px;
+  padding: 2px 0;
+  margin: 2px 0 4px 0;
+  display: block;
+}
+
+#kot-remaining-panel .kot-calc-result {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 4px;
+  padding-top: 6px;
+  border-top: 1px solid #e0e0e0;
+  font-size: 13px;
+  color: #333;
+}
+#kot-remaining-panel .kot-calc-val {
+  font-weight: bold;
+  color: #4a90d9;
+  flex: 1;
+}
+#kot-remaining-panel .kot-apply-btn {
+  background: #4a90d9;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  padding: 3px 10px;
+  font-size: 12px;
+  cursor: pointer;
+}
+#kot-remaining-panel .kot-apply-btn:hover { background: #357abd; }
+
+#kot-remaining-panel .kot-clear-btn {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  padding: 3px 8px;
+  font-size: 12px;
+  cursor: pointer;
+  color: #888;
+}
+#kot-remaining-panel .kot-clear-btn:hover { background: #f0f0f0; color: #555; }

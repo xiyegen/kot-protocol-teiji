@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "定時退社プロトコル",
+  "version": "1.0",
+  "description": "KOTのタイムカード画面に残り勤務時間を表示する。定時退社を支援する非公式ツール。",
+  "content_scripts": [
+    {
+      "matches": ["https://*.ta.kingoftime.jp/*"],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ]
+}
